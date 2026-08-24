@@ -13,27 +13,37 @@ public class Main {
     public static void main(String[] args) {
 
         PedidoComida pedidoComida =
-                new PedidoComida(1, "Av. Las Flores 123");
+                new PedidoComida(2584, "Av. Las Flores 123", "Delivery", 25);
 
         PedidoEncomienda pedidoEncomienda =
-                new PedidoEncomienda(2, "Av. Los Aromos 456");
+                new PedidoEncomienda(7534, "Av. Los Aromos 456", "Encomienda", 10);
 
         PedidoExpress pedidoExpress =
-                new PedidoExpress(3, "Av. Central 789");
+                new PedidoExpress(3925, "Av. Central 789", "Entrega Carta", 8);
 
 
-        System.out.println("===== SPEEDFAST =====");
+        System.out.println("    ===== SPEEDFAST =====   ");
 
-        System.out.println("\n--- PEDIDO COMIDA ---");
-        pedidoComida.asignarRepartidor();
+        System.out.println("\n--- PREPARANDO PEDIDO COMIDA ---");
         pedidoComida.asignarRepartidor("Carlos");
+        System.out.println("\n--- DATOS PEDIDO COMIDA ---");
+        pedidoComida.mostrarResumen();
+        pedidoComida.calcularTiempoEntrega();
 
-        System.out.println("\n--- PEDIDO ENCOMIENDA ---");
-        pedidoEncomienda.asignarRepartidor();
+        System.out.println("---------------------------");
+
+        System.out.println("\n--- PREPARANDO ENCOMIENDA ---");
         pedidoEncomienda.asignarRepartidor("Pedro");
+        System.out.println("\n--- DATOS DE ENCOMIENDA ---");
+        pedidoEncomienda.mostrarResumen();
+        pedidoEncomienda.calcularTiempoEntrega();
 
-        System.out.println("\n--- PEDIDO EXPRESS ---");
-        pedidoExpress.asignarRepartidor();
+        System.out.println("----------------------------");
+
+        System.out.println("\n--- PREPARANDO PEDIDO EXPRESS ---");
         pedidoExpress.asignarRepartidor("Juan");
+        System.out.println("\n--- DATOS DE PEDIDO EXPRESS ---");
+        pedidoExpress.mostrarResumen();
+        pedidoExpress.calcularTiempoEntrega();
     }
 }
